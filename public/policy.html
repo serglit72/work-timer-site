@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jobday Privacy Policy</title>
+<link rel="canonical" href="https://jobday.app/policy">
+<link rel="icon" href="/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="How Jobday handles your work records, Google Sheets data, location, voice notes, analytics and purchases.">
+<style>
+body{margin:0;font-family:system-ui,-apple-system,sans-serif;background:#0B1016;color:#F2F5F8;font-size:17px;line-height:1.55}
+main{max-width:720px;margin:0 auto;padding:48px 16px}
+a{color:#0AB0FF}
+.home{font-weight:800;text-decoration:none;color:#F2F5F8}
+h1{font-size:32px;margin:32px 0 8px}
+h2{font-size:22px;margin:40px 0 8px}
+.meta{color:#9AA7B5;margin:0 0 24px}
+footer{margin-top:48px;color:#9AA7B5;font-size:15px}
+</style>
+</head>
+<body>
+<main>
+<a class="home" href="/">Jobday</a>
+<h1>Jobday Privacy Policy</h1>
+<!-- Before publishing, replace this comment with <p class="meta">Last updated: [publication date]</p>. -->
+
+<h2>What stays on your phone</h2>
+<p>Your plans, sites, client names, addresses and phone numbers, the times you tap Arrived and Leave, voice notes, photos and reports are stored on your device. We do not receive them, except for the cases listed below.</p>
+
+<h2>Google Sheets</h2>
+<p>If you connect a sheet, you sign in with Google and give Jobday access only to the files you pick (the drive.file permission). The app reads your orders from that sheet and writes job statuses and times back to it. To notice new or changed rows while the app is closed, our server keeps an encrypted Google access token for your sheet and your phone's notification token. To tell a new or changed row from one you have already seen, the app sends today's rows (order number, address, task, client name and contact) to our server over an encrypted connection. The server turns them into one-way fingerprints at once and keeps only the fingerprints, never the rows, and does not write the rows to its logs. Disconnecting the sheet in Jobday revokes that access and deletes all of it. You can also remove access at any time in your Google Account settings. Jobday's use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+<h2>Matching your sheet's columns</h2>
+<p>When you connect a sheet, Jobday can suggest which column holds the date, the address and so on. For that, only the column headings and the kind of value in each column (date, number or text) go through our server to Google's Gemini service. Your rows are not sent.</p>
+
+<h2>Maps and drive times</h2>
+<p>To work out routes and drive times, the app sends the addresses of your stops to our server, which asks Google Maps Platform. To find the address where you are, it sends your location the same way. We use this only to give the app addresses, map positions and drive times. So that we don’t ask Google again for the same place, our server keeps addresses and map positions for up to 30 days and drive times for about 5 minutes, without your name or any ID of yours, and then deletes them automatically.</p>
+
+<h2>Weather</h2>
+<p>If the weather card is on in Settings, the app sends a rough location (rounded to about a kilometer) of your home or your next job site through our server to Open-Meteo to get the forecast. Our server keeps that forecast for up to 3 hours, so it doesn’t ask again for the same area. If our server doesn't answer, the app asks the US National Weather Service (api.weather.gov) for the forecast directly, sending the same rough location. The week-ahead weather strip asks Open-Meteo directly from your phone, also with the rough location.</p>
+
+<h2>Location</h2>
+<p>With your permission, the app reads your location while it is open, for example to fill in your home address or to start the route from where you are. Jobday does not track your location in the background and never records your work times from location.</p>
+
+<h2>Microphone, speech and photos</h2>
+<p>The microphone is used only when you dictate a note. Speech is turned into text by your phone's speech service (Apple on iPhone, Google on Android), which may process it on their servers. Photos you take or pick stay on your phone.</p>
+
+<h2>Reports written by AI (Pro)</h2>
+<p>When you ask Jobday to write up a report, the text of that day's voice notes for the site, the site name and the date go through our server to Anthropic, which writes the report. Our server does not keep that text after the report comes back. The finished report is stored on your phone. To apply the daily limit, our server keeps a count of report requests per day, which holds none of your notes.</p>
+
+<h2>Analytics and app security</h2>
+<p>We use Firebase (Google) to count how the app is used (screens opened, features used) and to check that requests come from the real app (Firebase App Check). This data does not include your client data. You can switch usage analytics off in Settings. We do not use an advertising ID and do not show ads. Google Analytics works out a rough region from your phone's internet address; we never see or keep that address. To apply daily limits, the app also signs in to Firebase with a random ID that carries no name or email.</p>
+
+<h2>Purchases</h2>
+<p>Subscriptions are handled by the App Store or Google Play. We receive only whether your subscription is active, never your payment details.</p>
+
+<h2>Sharing</h2>
+<p>We do not sell your data. We share it only with the services named above, which process it for us, or when the law requires it.</p>
+
+<h2>Keeping and deleting data</h2>
+<p>Data on your phone stays until you delete it or remove the app. Disconnecting your sheet deletes what our server keeps for it; if you don’t disconnect, our server deletes it after 30 days without contact from the app. Addresses and map positions are deleted after up to 30 days, as described under Maps and drive times. To ask us to delete anything else, write to <a href="mailto:support@jobday.app">support@jobday.app</a>.</p>
+
+<h2>Children</h2>
+<p>Jobday is not meant for children under 13, and we do not knowingly collect their data.</p>
+
+<h2>Changes</h2>
+<p>We will post changes on this page and update the date above.</p>
+
+<h2>Contact</h2>
+<p><a href="mailto:support@jobday.app">support@jobday.app</a></p>
+
+<footer>
+<nav aria-label="Legal"><a href="/">Home</a> · <a href="/support">Support</a></nav>
+</footer>
+</main>
+</body>
+</html>
