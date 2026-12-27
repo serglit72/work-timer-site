@@ -71,7 +71,6 @@ header.top .wrap{padding-block:.8rem;display:flex;align-items:center;justify-con
 .hero h1{font-size:clamp(2.2rem,5vw,3.6rem);font-weight:800;line-height:1.03;letter-spacing:-.035em;max-width:13ch;text-wrap:balance}
 .hero h1 em{font-style:normal;color:var(--accent)}
 .sub{color:var(--ink-photo);font-size:clamp(1rem,1.6vw,1.15rem);max-width:30rem}
-.ctas{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:.5rem}
 .note{color:var(--text-3);font-size:14px}
 .dots{display:flex;align-items:center;gap:.5rem;margin-top:.5rem}
 .dot{width:2rem;height:.3rem;border:0;border-radius:99px;background:rgba(242,245,248,.3);padding:0;cursor:pointer;position:relative;overflow:hidden}
@@ -121,7 +120,6 @@ section.band:first-of-type{border-top:0}
 .final{text-align:center}
 .final h2{max-width:22ch;margin:0 auto}
 .final p{color:var(--text-2);max-width:32rem;margin:.75rem auto 1.6rem;font-size:18px}
-.final .ctas{justify-content:center}
 
 footer{border-top:1px solid var(--line)}
 footer .wrap{padding-block:1.75rem 2.5rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.75rem 1.5rem;color:var(--text-3);font-size:14px}
@@ -305,7 +303,7 @@ section[id]{scroll-margin-top:4.5rem}
 <body class="dark">
 <header class="top"><div class="wrap">
 <a class="brand" href="/"><img src="img/app-icon.png" width="32" height="32" alt="">Jobday</a>
-<nav class="topnav" aria-label="Page"><a href="#who">Who it's for</a><a href="#how">How it works</a><a href="#features">Features</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></nav>
+<nav class="topnav" aria-label="Page"><a href="#who">Who it's for</a><a href="#how">How it works</a><a href="#features">Features</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a href="/policy">Privacy</a></nav>
 <a class="btn btn-primary" href="#get">Get Jobday Free</a>
 </div></header>
 
@@ -313,13 +311,10 @@ section[id]{scroll-margin-top:4.5rem}
 <div class="wrap h2-grid">
 <div class="h2-copy">
 <p class="h2-eyebrow">Built for professionals on the move</p>
-<h1>Your Workday. <em>Your Hours. Your Miles.</em></h1>
-<p class="h2-sub">Plan your jobs, track work hours and mileage, and keep your daily records in one simple app.</p>
+<h1>Your Workday. <em>Your Jobs. Your Records.</em></h1>
+<p class="h2-sub">Plan your jobs, record site visits with a tap, and estimate drive times and distances.</p>
 <p class="h2-sub2">Jobday helps field professionals stay organized from the first job to the last.</p>
-<div class="ctas" id="get">
-<a class="btn btn-primary" href="#"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.4 2-3.5 2-3.6-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.2-2.8.8-3.5.8s-1.9-.8-3.1-.8C6.8 7.3 5.3 8.2 4.5 9.6c-1.7 2.9-.4 7.2 1.2 9.6.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8s1.9.8 3.1.8c1.3 0 2.1-1.2 2.9-2.4.9-1.3 1.3-2.6 1.3-2.7-.1 0-2.7-1-2.7-3.9zM14.1 5.5c.6-.8 1.1-1.9 1-3-.9 0-2.1.6-2.7 1.4-.6.7-1.1 1.8-1 2.9 1 .1 2.1-.6 2.7-1.3z"/></svg>App Store</a>
-<a class="btn btn-ghost" href="#"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12-7.5a1 1 0 0 0 0-1.72l-12-7.5A1 1 0 0 0 7 4.5z"/></svg>Google Play</a>
-</div>
+<p class="h2-note" id="get">Coming to the App Store and Google Play.</p>
 <p class="h2-note">Free to start · No account required</p>
 <a class="h2-link" href="#how">See how it works &darr;</a>
 </div>
@@ -366,14 +361,14 @@ section[id]{scroll-margin-top:4.5rem}
 <p>Different job sites. Changing schedules. Hours to remember. Miles to record. When you're busy getting work done, the details are easy to forget. Jobday helps you keep those details organized as your day unfolds.</p>
 </div>
 <ul class="pains">
-<li><div class="ph"><img src="img/pain-arrival.webp" srcset="img/pain-arrival-640.webp 640w, img/pain-arrival.webp 1024w" sizes="(min-width:720px) 33rem, 100vw" width="1024" height="576" alt="" loading="lazy"><span class="scene">Friday, 4:50 PM · in the truck</span><p class="say">It logged my arrival at 7:30. I didn't have to remember.</p></div>
+<li><div class="ph"><img src="img/pain-arrival.webp" srcset="img/pain-arrival-640.webp 640w, img/pain-arrival.webp 1024w" sizes="(min-width:720px) 33rem, 100vw" width="1024" height="576" alt="" loading="lazy"><span class="scene">Friday, 4:50 PM · in the truck</span><p class="say">I tapped Arrived at 7:30. Now I can look up the time.</p></div>
 <div class="body"><div class="fix"><span class="feat">Today · arrivals</span>
 <div class="phone" style="--s:.64"><div class="scr"><iframe loading="lazy" title="Today timeline with the arrival at the office" src="landing/today-states.html?embed&amp;st=during"></iframe><span class="hl" style="left:calc(28px*var(--s));top:calc(452px*var(--s));width:calc(334px*var(--s));height:calc(64px*var(--s))"></span></div></div>
-<span class="note2">Arrivals are logged when you get to a site, with location on. <b>Edit a time and the original GPS time stays on record.</b></span></div></div></li>
-<li><div class="ph"><img src="img/pain-drive.webp" srcset="img/pain-drive-640.webp 640w, img/pain-drive.webp 1024w" sizes="(min-width:720px) 33rem, 100vw" width="1024" height="576" alt="" loading="lazy"><span class="scene">Between job 2 and job 3</span><p class="say">Every minute and every mile of the drive is on my day.</p></div>
+<span class="note2"><b>Tap Arrived or Leave to record the time.</b> If you edit a time, the original is kept.</span></div></div></li>
+<li><div class="ph"><img src="img/pain-drive.webp" srcset="img/pain-drive-640.webp 640w, img/pain-drive.webp 1024w" sizes="(min-width:720px) 33rem, 100vw" width="1024" height="576" alt="" loading="lazy"><span class="scene">Between job 2 and job 3</span><p class="say">I can see how long the drive to the next job might take.</p></div>
 <div class="body"><div class="fix"><span class="feat">Today · drive and miles</span>
 <div class="phone" style="--s:.64"><div class="scr"><iframe loading="lazy" title="Shift complete card with drive time and breaks" src="landing/today-states.html?embed&amp;st=after"></iframe><span class="hl" style="left:calc(30px*var(--s));top:calc(262px*var(--s));width:calc(330px*var(--s));height:calc(46px*var(--s))"></span></div></div>
-<span class="note2"><b>Drive time and miles are part of the day,</b> site to site. Time is worked out with current traffic, so you know when to leave.</span></div></div></li>
+<span class="note2"><b>See estimated drive times and distances between sites.</b> Drive-time estimates use current traffic to help you decide when to leave.</span></div></div></li>
 <li><div class="ph"><img src="img/pain-break.webp" srcset="img/pain-break-640.webp 640w, img/pain-break.webp 1024w" sizes="(min-width:720px) 33rem, 100vw" width="1024" height="576" alt="" loading="lazy"><span class="scene">2:40 PM · still no lunch</span><p class="say">My phone nudged me, so I took my lunch on time.</p></div>
 <div class="body"><div class="fix"><span class="feat">Break reminders · free</span>
 <div class="phone" style="--s:.64"><div class="scr"><iframe loading="lazy" title="On shift card with the lunch reminder" src="landing/today-states.html?embed&amp;st=during"></iframe><span class="hl" style="left:calc(24px*var(--s));top:calc(274px*var(--s));width:calc(336px*var(--s));height:calc(38px*var(--s))"></span></div></div>
@@ -381,7 +376,7 @@ section[id]{scroll-margin-top:4.5rem}
 <li><div class="ph"><img src="img/pain-week.webp" srcset="img/pain-week-640.webp 640w, img/pain-week.webp 1024w" sizes="(min-width:720px) 33rem, 100vw" width="1024" height="576" alt="" loading="lazy"><span class="scene">Friday night · at the kitchen table</span><p class="say">My week added itself up, and I can export my records in one tap.</p></div>
 <div class="body"><div class="fix"><span class="feat">Work log · export</span>
 <div class="phone" style="--s:.64"><div class="scr"><iframe loading="lazy" title="Export CSV sheet with the week's rows" src="landing/export.html?embed"></iframe><span class="hl" style="left:calc(14px*var(--s));top:calc(758px*var(--s));width:calc(362px*var(--s));height:calc(58px*var(--s))"></span></div></div>
-<span class="note2">Hours add up <b>per day and per week</b> as you go. Fix what's off, then <b>export the week as a CSV</b> for Excel or your own records, with hours, breaks, drive time, miles and GPS times <span class="pro">PRO</span>.</span></div></div></li>
+<span class="note2">Review your recorded times <b>by day or week</b>. Fix what's off, then <b>export the week as a CSV</b> for Excel or your own records, with recorded hours, breaks, and estimated drive times and distances <span class="pro">PRO</span>.</span></div></div></li>
 </ul>
 </section>
 
@@ -392,11 +387,11 @@ section[id]{scroll-margin-top:4.5rem}
 </div>
 <ul class="feats">
 <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0119 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><h3>Google Maps in one tap</h3><p>Open the route to your next site in Google Maps right from the app.</p></li>
-<li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16l2-6a2 2 0 012-1.4h8A2 2 0 0118 10l2 6M4 16v3h3v-1.5h10V19h3v-3M4 16h16"/></svg></span><h3>Drive time, traffic and miles</h3><p>Estimated time on the road between sites, with current traffic, the miles for every day, and when to head out so you are not late.</p></li>
+<li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16l2-6a2 2 0 012-1.4h8A2 2 0 0118 10l2 6M4 16v3h3v-1.5h10V19h3v-3M4 16h16"/></svg></span><h3>Drive time, traffic and miles</h3><p>See estimated drive times with current traffic and route distances between sites.</p></li>
 <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4L19 9a2.8 2.8 0 00-4-4L4 16v4z"/><path d="M13.5 6.5l4 4"/></svg></span><h3>Change the day on the go</h3><p>Add a job or move one in the middle of the shift. The times re-lay out around it.</p></li>
 <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3v7a3 3 0 006 0V3M9 3v18M17 3c-2 2-2 6 0 8v10"/></svg></span><h3>Breaks, not just lunch</h3><p>Reminders for rest breaks and meal breaks, timed to your shift. Free.</p></li>
 <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a3 3 0 00-3 3v5a3 3 0 006 0V6a3 3 0 00-3-3z"/><path d="M6 11a6 6 0 0012 0M12 17v4M9 21h6"/></svg></span><h3>Say it, don't type it</h3><p>Talk through what you did at the site and Jobday saves it as a voice report, with your site photos.</p></li>
-<li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V4M8 8l4-4 4 4M5 13v6h14v-6"/></svg></span><h3>Export your hours <span class="pro">PRO</span></h3><p>Send a week, two weeks or any dates as a CSV for Excel: times in and out, breaks, drive minutes, miles and GPS times.</p></li>
+<li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V4M8 8l4-4 4 4M5 13v6h14v-6"/></svg></span><h3>Export your hours <span class="pro">PRO</span></h3><p>Send a week, two weeks or any dates as a CSV for Excel: recorded times in and out, breaks, and estimated drive times and distances.</p></li>
 </ul>
 </section>
 
@@ -440,11 +435,11 @@ section[id]{scroll-margin-top:4.5rem}
 <li>No account required to get started.</li>
 <li>No ads.</li>
 <li>Your work records are stored primarily on your device.</li>
-<li>Location-based features help identify job visits without requiring a continuous GPS route log.</li>
+<li>Jobday uses your location while the app is open for things like starting a route from where you are.</li>
 <li>You control your phone's location permissions.</li>
 <li>We don't sell your personal data.</li>
 </ul>
-<p class="priv-note">Map and drive-time requests use outside services, and usage analytics can be turned off in Settings. <a href="/privacy">Learn about privacy</a></p>
+<p class="priv-note">Map and drive-time requests use outside services, and usage analytics can be turned off in Settings. <a href="/policy">Learn about privacy</a></p>
 </section>
 
 <section class="band" id="pricing" aria-labelledby="price-h">
@@ -455,7 +450,12 @@ section[id]{scroll-margin-top:4.5rem}
 </div>
 <div class="compare">
 <div class="col"><h3>Jobday Free <span class="num">$0</span></h3><ul><li>Plan jobs and site visits</li><li>Track work hours, with overtime and PTO</li><li>Break reminders</li><li>Daily work records, history for this week and last</li></ul><a class="btn btn-ghost colbtn" href="#get">Get Jobday Free</a></div>
-<div class="col col-main"><h3>Jobday Pro <span class="num">$4.99/month or $34.99/year<small class="save">(Save ~42%)</small></span></h3><ul><li>Full work history and CSV export</li><li>Choose how drive time counts in your records</li><li>Unlimited job photos and voice notes</li><li>Everything in Free</li></ul><a class="btn btn-primary colbtn" href="#get">Try Jobday Pro · 30 days free</a></div>
+<div class="col col-main">
+<h3>Jobday Pro</h3>
+<!-- At the store release, replace this line with <p class="pp">Launch offer: start Pro by [release date + 30 days] and get your first month free.</p>. Restore this comment when the offer ends. -->
+<p class="pp">7 days free, then $14.99/month or $119.99/year. Cancel anytime.</p>
+<p class="pp"><b>Save ~33% with the annual plan.</b></p>
+<ul><li>Full work history and CSV export</li><li>Choose how drive time counts in your records</li><li>Unlimited job photos and voice notes</li><li>Everything in Free</li></ul><a class="btn btn-primary colbtn" href="#get">Try Jobday Pro · 7 days free</a></div>
 </div>
 <p class="fine">Subscription automatically renews unless canceled. Manage or cancel through your App Store or Google Play subscription settings. Trial eligibility and final terms are shown before purchase.</p>
 </section>
@@ -465,9 +465,9 @@ section[id]{scroll-margin-top:4.5rem}
 <div class="faq">
 <details><summary>Who is Jobday for?</summary><p>Jobday is designed for people who work at different locations, including employees, independent contractors, and owner-operators of small service businesses.</p></details>
 <details><summary>Do I need an account?</summary><p>No. You can get started without creating an account.</p></details>
-<details><summary>Does Jobday track my location all day?</summary><p>Jobday uses location-based features to help identify visits to job sites. It is not designed as a continuous route-history tracker. Location accuracy and background behavior depend on your device and permissions.</p></details>
+<details><summary>Does Jobday track my location all day?</summary><p>With your permission, Jobday uses your location while the app is open. Tap Arrived or Leave to record work times.</p></details>
 <details><summary>Can I review or correct my work records?</summary><p>Yes. Jobday lets you review and adjust supported entries so your records reflect your actual working day.</p></details>
-<details><summary>Can I use Jobday to track mileage?</summary><p>Yes. Jobday includes mileage and travel-time tracking for work-related trips.</p></details>
+<details><summary>Can I see how far it is to my next job?</summary><p>Yes. Jobday estimates route distances and drive times between sites.</p></details>
 <details><summary>Does Jobday replace my employer's timesheet system?</summary><p>Not necessarily. Jobday is a personal workday recordkeeping tool. Your employer may require its own timekeeping system, and applicable policies determine how working time and mileage are treated.</p></details>
 <details><summary>Can I track my employees with Jobday?</summary><p>Jobday currently focuses on individual workday management. Team management features are not included in the current individual offering.</p></details>
 <details><summary>Is Jobday free?</summary><p>Yes. Jobday offers a free version and an optional Pro subscription with additional features.</p></details>
@@ -478,13 +478,11 @@ section[id]{scroll-margin-top:4.5rem}
 <section class="band final" aria-labelledby="final-h">
 <h2 id="final-h">Make Every Workday Easier to Manage.</h2>
 <p>Your jobs, hours, miles, and work records, all in one place. Built for real work. Designed for real workdays.</p>
-<div class="ctas"><a class="btn btn-primary" href="#"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.4 2-3.5 2-3.6-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.2-2.8.8-3.5.8s-1.9-.8-3.1-.8C6.8 7.3 5.3 8.2 4.5 9.6c-1.7 2.9-.4 7.2 1.2 9.6.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8s1.9.8 3.1.8c1.3 0 2.1-1.2 2.9-2.4.9-1.3 1.3-2.6 1.3-2.7-.1 0-2.7-1-2.7-3.9zM14.1 5.5c.6-.8 1.1-1.9 1-3-.9 0-2.1.6-2.7 1.4-.6.7-1.1 1.8-1 2.9 1 .1 2.1-.6 2.7-1.3z"/></svg>App Store</a>
-<a class="btn btn-ghost" href="#"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12-7.5a1 1 0 0 0 0-1.72l-12-7.5A1 1 0 0 0 7 4.5z"/></svg>Google Play</a>
-</div>
+<a class="btn btn-primary" href="#pricing">See plans</a>
 </section>
 </main>
 
-<footer><div class="wrap"><span>Photos are AI-generated illustrations.</span><span>© 2026 AICONS LLC · Jobday · <a href="mailto:support@jobday.app">support@jobday.app</a></span><nav aria-label="Legal"><a href="/privacy">Privacy</a><a href="/support">Support</a></nav></div></footer>
+<footer><div class="wrap"><span>Photos are AI-generated illustrations.</span><span>© 2026 AICONS LLC · Jobday · <a href="mailto:support@jobday.app">support@jobday.app</a></span><nav aria-label="Legal"><a href="/policy">Privacy</a><a href="/support">Support</a></nav></div></footer>
 
 </body>
 </html>

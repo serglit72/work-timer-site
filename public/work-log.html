@@ -146,8 +146,8 @@ return `<div class="grab"></div><div class="shh"><div><div class="t">${d.full}</
 ${d.e.map((x,j)=>`<div class="ent"><div class="n"><span>${x.nm}</span><small class="num">${du(x.o-x.i)}</small></div><div class="a">${AD[x.nm]}</div>
 <div class="io"><div class="stp${x.oi!=null&&x.oi!=x.i?' chg':''}"><button data-j="${j}" data-k="i" data-v="-15">${I.min}</button><div><div class="l">In</div><div class="v num">${hmT(x.i)}</div></div><button data-j="${j}" data-k="i" data-v="15">${I.plus}</button></div>
 <div class="stp${x.oo!=null&&x.oo!=x.o?' chg':''}"><button data-j="${j}" data-k="o" data-v="-15">${I.min}</button><div><div class="l">Out</div><div class="v num">${hmT(x.o)}</div></div><button data-j="${j}" data-k="o" data-v="15">${I.plus}</button></div></div>
-${x.oo!=null&&x.oo!=x.o?`<div class="orig num">GPS logged out ${hmT(x.oo)} · edited</div>`:''}</div>${j==0?`<div class="brk"><span>Lunch · unpaid</span><b class="num">${d.lunch}m</b></div>`:''}`).join('')}
-<div class="note">${I.info}<span>Original GPS times are kept. Edited entries are marked in the export.</span></div>
+${x.oo!=null&&x.oo!=x.o?`<div class="orig num">Original leave time ${hmT(x.oo)} · edited</div>`:''}</div>${j==0?`<div class="brk"><span>Lunch · unpaid</span><b class="num">${d.lunch}m</b></div>`:''}`).join('')}
+<div class="note">${I.info}<span>Original recorded times are kept. Edited entries are marked in the export.</span></div>
 <div class="brow"><button class="btn ghost" data-close>Cancel</button><button class="btn" data-save>${I.chk}Save</button></div>`}
 function expSheet(){
 const flat=D.filter(d=>d.e).flatMap(d=>d.e.map(x=>({d:d.w+' '+d.n,...x})));
